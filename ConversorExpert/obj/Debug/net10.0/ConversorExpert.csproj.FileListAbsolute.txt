@@ -1,0 +1,14 @@
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\bin\Debug\net10.0\ConversorExpert.exe
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\bin\Debug\net10.0\ConversorExpert.deps.json
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\bin\Debug\net10.0\ConversorExpert.runtimeconfig.json
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\bin\Debug\net10.0\ConversorExpert.dll
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\bin\Debug\net10.0\ConversorExpert.pdb
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.AssemblyInfoInputs.cache
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.AssemblyInfo.cs
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.csproj.CoreCompileInputs.cache
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.dll
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\refint\ConversorExpert.dll
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.pdb
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ConversorExpert.genruntimeconfig.cache
+C:\Users\lucas\Documents\UNA\1-semestre\Daniel - interacao humana e computador ux\LabDoNet\ConversorExpert\obj\Debug\net10.0\ref\ConversorExpert.dll
